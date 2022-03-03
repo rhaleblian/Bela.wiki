@@ -1,0 +1,1 @@
+I need to review what about the OSC subsystem made TouchOSC barf.  And retest.
